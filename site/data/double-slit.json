@@ -1,0 +1,1100 @@
+{
+  "id": "double-slit",
+  "program": "Double slit",
+  "title": "Double-Slit Program: Logic Chain, Strengths & Gaps",
+  "summary": "Where 'One Electron, Coupled Fields, and the Double Slit' stands after v1.0 → v2.0 → final preface: the argument step by step, what holds, and 8 gaps in the order to close them.",
+  "navLabel": "Double slit",
+  "toc": [
+    {
+      "id": "blocking",
+      "label": "Most blocking gaps"
+    },
+    {
+      "id": "question",
+      "label": "Starting question and turning point"
+    },
+    {
+      "id": "logic-chain",
+      "label": "Logic chain"
+    },
+    {
+      "id": "strengths",
+      "label": "Strengths"
+    },
+    {
+      "id": "gap-tracker",
+      "label": "Gap tracker"
+    },
+    {
+      "id": "order",
+      "label": "Suggested order to close them"
+    },
+    {
+      "id": "quotes",
+      "label": "Quotes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "blocking",
+      "heading": "Most blocking gaps",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "danger",
+          "lead": "The visibility physics holds; the extension doesn't connect yet.",
+          "body": "The κ test is not derived from the Yukawa χ Lagrangian, so it does not yet test the χ model. H4, the coupled-field ontology, has no gauge-invariant observable that would separate it from ordinary propagation."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "G1: Solve the χ field equation for the two-path geometry and see whether κ∫n_B dt falls out.",
+            "G2: Name one gauge-invariant observable or theorem that separates H4 from H0, or downgrade H4 to a research heuristic.",
+            "G3 + G4: State whether χ is fundamental or effective, and specify a real knob for n_B."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gap count: 2 blocking, 3 important, 3 minor (8 total). The order and decisiveness come from the review; the severity labels are my judgment, since the review ranks by dependence and doesn't assign severity."
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "heading": "Starting question and turning point",
+      "blocks": [
+        {
+          "type": "quoteRef",
+          "id": "Q1"
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "v1.0",
+              "detail": "Proposal and summary request; then a stress test."
+            },
+            {
+              "title": "Turning point",
+              "detail": "The first stress test separated three things v1.0 had partly conflated: the formal split ψ = u + iv, the physical probe interaction near slit B, and the ontology of two coupled electron subfields."
+            },
+            {
+              "title": "v2.0",
+              "detail": "Separated H0–H4, adopted γ = Tr(U_Aρ_D U_B†), added an illustrative Yukawa χ Lagrangian, proposed the residual κ test, and added controls and pre-registration."
+            },
+            {
+              "title": "Final preface",
+              "detail": "Reframed around detector records, an operational 'field', matter as possible stable field patterns, and judging subatomic and neuroscience hypotheses at their own scales."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "logic-chain",
+      "heading": "Logic chain",
+      "caption": "Steps, types and origins are from the review. Ratings are my reading of its verdicts; the review itself names L5 and L7 as the weakest links. Solid = established or correct; Plausible = reasonable but untested; Weak = an unsupported jump; Missing = not done.",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "links"
+        },
+        {
+          "type": "text",
+          "text": "Main chain: observation → two-path visibility model → visibility loss is not collapse → coupled-field analogy → one organized excitation → χ/κ extension → need for derivation, controls and falsifiers. It is solid through the visibility physics and breaks at the two jumps the review names."
+        }
+      ]
+    },
+    {
+      "id": "strengths",
+      "heading": "Strengths",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "strengths"
+        }
+      ]
+    },
+    {
+      "id": "gap-tracker",
+      "heading": "Gap tracker",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "gaps"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "heading": "Suggested order to close them",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "steps"
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "heading": "Quotes",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "quotes"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "L1",
+      "program": "Double slit",
+      "order": 1,
+      "crossLinks": [],
+      "claim": "Single-electron double-slit runs build interference from individual events; path-sensitive probes can reduce visibility without absorbing the electron.",
+      "type": "Observation",
+      "provenance": "You, v1/v2; Tonomura, Buks, Dürr, Neder",
+      "rating": "Solid",
+      "why": "Established experiments.",
+      "gaps": "—",
+      "tone": "success"
+    },
+    {
+      "id": "L2",
+      "program": "Double slit",
+      "order": 2,
+      "crossLinks": [
+        "G7"
+      ],
+      "claim": "I(φ) = I_A + I_B + b + 2√(I_A I_B) Re(mγe^{iφ}), with mode overlap m and probe overlap γ.",
+      "type": "Formal result",
+      "provenance": "You, v2, with chatbot correction",
+      "rating": "Solid",
+      "why": "The review calls it the strongest link; standard wave optics.",
+      "gaps": "G7",
+      "tone": "success"
+    },
+    {
+      "id": "L3",
+      "program": "Double slit",
+      "order": 3,
+      "crossLinks": [
+        "G7"
+      ],
+      "claim": "Fringe loss can come from phase shift, stochastic phase, entanglement, attenuation, mode mismatch or background — not only absorption or collapse.",
+      "type": "Interpretation",
+      "provenance": "You, v1/v2; chatbot sharpened",
+      "rating": "Solid",
+      "why": "Follows from L2: visibility change alone doesn't pick a mechanism.",
+      "gaps": "G7",
+      "tone": "success"
+    },
+    {
+      "id": "L4",
+      "program": "Double slit",
+      "order": 4,
+      "crossLinks": [],
+      "claim": "For a real Hamiltonian, ψ = u + iv gives coupled real equations; Maxwell's E and B pack into the complex Riemann–Silberstein vector.",
+      "type": "Formal result",
+      "provenance": "You, v1/v2",
+      "rating": "Solid",
+      "why": "Correct mathematics.",
+      "gaps": "—",
+      "tone": "success"
+    },
+    {
+      "id": "L5",
+      "program": "Double slit",
+      "order": 5,
+      "crossLinks": [
+        "G2"
+      ],
+      "claim": "The Maxwell analogy suggests the complex wave encodes coupled physical degrees of freedom; u and v alone aren't gauge-invariant.",
+      "type": "Interpretation / ontology",
+      "provenance": "You, v1/v2; chatbot stressed gauge",
+      "rating": "Weak",
+      "why": "Named by the review as the weakest jump: coupled components → coupled physical fields.",
+      "gaps": "G2",
+      "tone": "warning"
+    },
+    {
+      "id": "L6",
+      "program": "Double slit",
+      "order": 6,
+      "crossLinks": [
+        "G5"
+      ],
+      "claim": "One electron is one coherent excitation with multiple maxima; the screen is an active amplifying system.",
+      "type": "Formal result / interpretation",
+      "provenance": "You, v2",
+      "rating": "Solid",
+      "why": "Standard single-particle QM (Strength 2). The detector relaxation story is not yet dynamical.",
+      "gaps": "G5",
+      "tone": "success"
+    },
+    {
+      "id": "L7",
+      "program": "Double slit",
+      "order": 7,
+      "crossLinks": [
+        "G1",
+        "G3",
+        "G4"
+      ],
+      "claim": "A reciprocal χ field near slit B via Yukawa coupling; residual phase δ_extra = κ∫n_B dt as a falsifiable extension.",
+      "type": "Formal model / proposed ontology",
+      "provenance": "You, v2; chatbot suggested residual test",
+      "rating": "Weak",
+      "why": "Named by the review as the second weakest jump: κ isn't derived from χ.",
+      "gaps": "G1, G3, G4",
+      "tone": "warning"
+    },
+    {
+      "id": "L8",
+      "program": "Double slit",
+      "order": 8,
+      "crossLinks": [
+        "G2"
+      ],
+      "claim": "Separate H0 ordinary, H1 stochastic phase, H2 entanglement, H3 nonlinear/reciprocal, H4 coupled-field ontology.",
+      "type": "Formal/interpretive hierarchy",
+      "provenance": "Chatbot introduced; you refined",
+      "rating": "Solid",
+      "why": "Clean separation; but H4 has no falsifier.",
+      "gaps": "G2",
+      "tone": "success"
+    },
+    {
+      "id": "L9",
+      "program": "Double slit",
+      "order": 9,
+      "crossLinks": [
+        "G6"
+      ],
+      "claim": "H4 not yet falsifiable; κ not derived; χ needs regime and bounds; confounds need controls.",
+      "type": "Formal/interpretive critique",
+      "provenance": "Chatbot second stress test",
+      "rating": "Solid",
+      "why": "Accurate self-critique, adopted into the controls and pre-registration.",
+      "gaps": "G6",
+      "tone": "success"
+    },
+    {
+      "id": "L10",
+      "program": "Double slit",
+      "order": 10,
+      "crossLinks": [
+        "G8"
+      ],
+      "claim": "Detector-record-first method; 'field' = quantity varying in space and time; matter as stable field patterns; cortical fields may sustain wakefulness.",
+      "type": "Interpretation / ontology / hypothesis",
+      "provenance": "You, final preface",
+      "rating": "Plausible",
+      "why": "My judgment: method is sound (Strength 6); the matter and cortical claims are untested here.",
+      "gaps": "G8"
+    }
+  ],
+  "strengths": [
+    {
+      "id": "S1",
+      "program": "Double slit",
+      "order": 1,
+      "crossLinks": [],
+      "title": "Operational decomposition of visibility",
+      "reaches": "Separates arm intensities, mode overlap, probe coherence and background; shows a visibility change alone doesn't identify a mechanism.",
+      "stops": "Does not reach the ontology."
+    },
+    {
+      "id": "S2",
+      "program": "Double slit",
+      "order": 2,
+      "crossLinks": [],
+      "title": "Single-excitation, two-mode picture",
+      "reaches": "Correct standard QM; rules out 'two particles through both slits'.",
+      "stops": "Does not establish coupled subfields."
+    },
+    {
+      "id": "S3",
+      "program": "Double slit",
+      "order": 3,
+      "crossLinks": [],
+      "title": "Which-path and conditional-correlation analysis",
+      "reaches": "γ = Tr(U_Aρ_D U_B†) and conditional vs unconditional patterns; supported by Buks, Dürr, Neder. Reaches probe entanglement and dephasing.",
+      "stops": "Does not reach H4."
+    },
+    {
+      "id": "S4",
+      "program": "Double slit",
+      "order": 4,
+      "crossLinks": [
+        "G2"
+      ],
+      "title": "Revised honesty about gauge symmetry",
+      "reaches": "Concedes u,v aren't gauge-invariant fields; retreats to 'coupled degrees of freedom, not necessarily u,v'.",
+      "stops": "The retreat leaves H4 without an observable (G2)."
+    },
+    {
+      "id": "S5",
+      "program": "Double slit",
+      "order": 5,
+      "crossLinks": [
+        "G1",
+        "G4"
+      ],
+      "title": "Pre-registration and controls",
+      "reaches": "Probe off, distant, symmetric, coherent gate, measured voltage noise, amplitude-only attenuator, strength scaling — serious methodology.",
+      "stops": "Credible only if κ is derived from χ and n_B is independently controllable (G1, G4)."
+    },
+    {
+      "id": "S6",
+      "program": "Double slit",
+      "order": 6,
+      "crossLinks": [],
+      "title": "Scale-specific final framing",
+      "reaches": "Record-first, operational 'field', subatomic and neuroscience judged separately; prevents cross-scale overreach.",
+      "stops": "The neuroscience hypothesis is not tested in this conversation."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "rank": 1,
+      "name": "κ test not derived from the Yukawa χ Lagrangian",
+      "missing": "The test uses δ_extra = κ∫n_B(t)dt with κ as an independent parameter. In the χ model the phase comes from ∫⟨χ_B(t)⟩dt, sourced by electron density and apparatus. Its dependence on n_B, geometry, M and g has to be calculated.",
+      "severity": "Blocking",
+      "category": "Math",
+      "decisive": "Decisive against the claim that the κ test tests the χ model. Follows from the Lagrangian's formal structure.",
+      "next": "Solve (□ + M²)χ = −gψ̄ψ for the two-path geometry with a localized source at B. Derive the weak-coupling phase. If it reduces to κ∫n_B dt, express κ in g, M and geometry; if not, relabel κ as an independent nonlinear extension.",
+      "links": "L7",
+      "program": "Double slit",
+      "order": 1,
+      "crossLinks": [
+        "L7"
+      ]
+    },
+    {
+      "id": "G2",
+      "rank": 2,
+      "name": "H4 has no gauge-invariant observable or structural falsifier",
+      "missing": "H4 (coupled-field ontology) remains a research direction, not an empirical hypothesis. The gauge objection defeats literal u,v fields, not unspecified coupled degrees of freedom.",
+      "severity": "Blocking",
+      "category": "Empirical",
+      "decisive": "Decisive against H4 as an empirical claim; not against it as an interpretive program.",
+      "next": "Name one gauge-invariant observable nonzero under H4 but zero under H0, or one theorem H4 violates and H0 doesn't. Otherwise downgrade H4 to 'research heuristic' in the executive summary.",
+      "links": "L5, L8",
+      "program": "Double slit",
+      "order": 2,
+      "crossLinks": [
+        "L5",
+        "L8"
+      ]
+    },
+    {
+      "id": "G3",
+      "rank": 3,
+      "name": "χ regime and precision bounds unstated",
+      "missing": "A fundamental scalar coupled as gχψ̄ψ is constrained by g−2, atomic spectroscopy, fifth-force tests, stellar cooling and collider/beam-dump searches. If χ is an effective apparatus mode, it isn't a new electron subfield.",
+      "severity": "Important",
+      "category": "Physical consistency",
+      "decisive": "Decisive only if χ is fundamental and its parameters are already excluded.",
+      "next": "State whether χ is fundamental or effective. If fundamental, cite bounds on g, M and check the experiment probes unexplored space. If effective, identify the microscopic collective mode.",
+      "links": "L7",
+      "program": "Double slit",
+      "order": 3,
+      "crossLinks": [
+        "L7"
+      ]
+    },
+    {
+      "id": "G4",
+      "rank": 4,
+      "name": "Experimental knob for n_B not specified",
+      "missing": "In a mesoscopic Mach–Zehnder, changing branch weight also changes beam-splitter settings, I_A, I_B, mode matching m and probe coupling γ. 'Holding everything fixed while scanning n_B' is not yet a protocol.",
+      "severity": "Important",
+      "category": "Empirical",
+      "decisive": "Not decisive until the platform is specified; then a feasibility constraint.",
+      "next": "Specify the physical knob for n_B and quantify leakage into I_A, I_B, m and γ. If leakage is large, the κ test isn't operational.",
+      "links": "L7",
+      "program": "Double slit",
+      "order": 4,
+      "crossLinks": [
+        "L7"
+      ]
+    },
+    {
+      "id": "G5",
+      "rank": 5,
+      "name": "'Vertical relaxation' is verbal, not dynamical",
+      "missing": "Charge conservation ∂ₜρ + ∇·J = 0 is stated, and conditional update is distinguished from local charge transfer, but no equation of motion, order parameter, damping term or timescale is given.",
+      "severity": "Important",
+      "category": "Math",
+      "decisive": "Not decisive for the visibility argument; important for the capture/detector interpretation.",
+      "next": "Write the relaxation equation, or mark it explicitly as a conjecture rather than a model.",
+      "links": "L6",
+      "program": "Double slit",
+      "order": 5,
+      "crossLinks": [
+        "L6"
+      ]
+    },
+    {
+      "id": "G6",
+      "rank": 6,
+      "name": "Free-space platform parameters missing",
+      "missing": "Section 8.2 promises illustrative values, but none appear.",
+      "severity": "Minor",
+      "category": "Conceptual/wording",
+      "decisive": "Presentation gap, not conceptual.",
+      "next": "Add the illustrative free-space values Section 8.2 promises.",
+      "links": "L9",
+      "program": "Double slit",
+      "order": 6,
+      "crossLinks": [
+        "L9"
+      ]
+    },
+    {
+      "id": "G7",
+      "rank": 7,
+      "name": "Minor formal and reference issues",
+      "missing": "The Gaussian characteristic-function line should read ⟨e^{iδ}⟩ = e^{iμ − σ²/2}. The visibility formula is garbled in one place. Reference [9], dated 2026, needs verifying.",
+      "severity": "Minor",
+      "category": "Math",
+      "decisive": "Not decisive. My check: for Gaussian δ with mean μ and variance σ², the review's correction is right.",
+      "next": "Fix the characteristic-function line and the garbled visibility formula; verify reference [9].",
+      "links": "L2, L3",
+      "program": "Double slit",
+      "order": 7,
+      "crossLinks": [
+        "L2",
+        "L3"
+      ]
+    },
+    {
+      "id": "G8",
+      "rank": 8,
+      "name": "Neuroscience hypothesis not connected to the electron program",
+      "missing": "The cortical-field hypothesis is separate. The double-slit work neither supports nor undermines it.",
+      "severity": "Minor",
+      "category": "Conceptual/wording",
+      "decisive": "Not a defect if kept separate; 'judge each by the evidence at its own scale' is the right response.",
+      "next": "Keep it in its own track with its own evidence; don't cite the electron work as support.",
+      "links": "L10",
+      "program": "Double slit",
+      "order": 8,
+      "crossLinks": [
+        "L10"
+      ]
+    }
+  ],
+  "claims": [],
+  "steps": [
+    {
+      "id": "O1",
+      "program": "Double slit",
+      "order": 1,
+      "crossLinks": [
+        "G1"
+      ],
+      "title": "Derive κ from χ (G1)",
+      "detail": "The review's first gap to tackle. Everything about the κ experiment depends on it."
+    },
+    {
+      "id": "O2",
+      "program": "Double slit",
+      "order": 2,
+      "crossLinks": [
+        "G2"
+      ],
+      "title": "Give H4 a falsifier or downgrade it (G2)",
+      "detail": "One gauge-invariant observable or structural theorem, or 'research heuristic' in the executive summary."
+    },
+    {
+      "id": "O3",
+      "program": "Double slit",
+      "order": 3,
+      "crossLinks": [
+        "G3"
+      ],
+      "title": "Fix χ's regime and bounds (G3)",
+      "detail": "Fundamental vs effective; existing constraints on g and M."
+    },
+    {
+      "id": "O4",
+      "program": "Double slit",
+      "order": 4,
+      "crossLinks": [
+        "G4"
+      ],
+      "title": "Specify the n_B knob (G4)",
+      "detail": "Quantify leakage into I_A, I_B, m and γ."
+    },
+    {
+      "id": "O5",
+      "program": "Double slit",
+      "order": 5,
+      "crossLinks": [
+        "G5"
+      ],
+      "title": "Model or relabel vertical relaxation (G5)",
+      "detail": "An equation of motion, or call it a conjecture."
+    },
+    {
+      "id": "O6",
+      "program": "Double slit",
+      "order": 6,
+      "crossLinks": [
+        "G6",
+        "G7"
+      ],
+      "title": "Clean-up (G6, G7)",
+      "detail": "Platform values, the characteristic-function line, the garbled visibility formula, reference [9]."
+    },
+    {
+      "id": "O7",
+      "program": "Double slit",
+      "order": 7,
+      "crossLinks": [
+        "G8"
+      ],
+      "title": "Keep neuroscience separate (G8)",
+      "detail": "Its own track, its own evidence."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "program": "Double slit",
+      "order": 1,
+      "crossLinks": [],
+      "text": "Can a single electron be understood as a coherent field excitation whose double-slit interference is changed by local physical interactions near one slit — phase shifts, phase noise, or path correlations — without invoking observation or collapse as primitive acts?",
+      "speaker": "review",
+      "location": "Central question, as the review restates it",
+      "tags": [
+        "question",
+        "interference"
+      ],
+      "note": "",
+      "provenance": "Review restatement on the double-slit page"
+    },
+    {
+      "id": "Q2",
+      "program": "Double slit",
+      "order": 2,
+      "crossLinks": [],
+      "text": "The hypothesis is to find the underlying field mechanism, not to regard ‘observation’ as a primitive physical act.",
+      "speaker": "Greg",
+      "location": "Proposal",
+      "tags": [
+        "observation"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q3",
+      "program": "Double slit",
+      "order": 3,
+      "crossLinks": [],
+      "text": "The immediate question is not why an electron ‘decides’ to travel through one slit.",
+      "speaker": "Greg",
+      "location": "Proposal",
+      "tags": [
+        "path"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q4",
+      "program": "Double slit",
+      "order": 4,
+      "crossLinks": [],
+      "text": "The double slit is best treated as a sequence of physical interactions involving a structured field excitation and material boundaries.",
+      "speaker": "Greg",
+      "location": "Proposal",
+      "tags": [
+        "field"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q5",
+      "program": "Double slit",
+      "order": 5,
+      "crossLinks": [
+        "L6"
+      ],
+      "text": "One coherent excitation may have two spatial maxima without constituting two independent electrons.",
+      "speaker": "Greg",
+      "location": "Proposal",
+      "tags": [
+        "excitation"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q6",
+      "program": "Double slit",
+      "order": 6,
+      "crossLinks": [],
+      "text": "The most defensible immediate program is not to ‘prove two subfields,’ but to obtain a complete, operational account of local slit-side coupling while developing the electron-field ontology as a separate, mathematically accountable reconstruction.",
+      "speaker": "Greg",
+      "location": "Proposal",
+      "tags": [
+        "program"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q7",
+      "program": "Double slit",
+      "order": 7,
+      "crossLinks": [
+        "L10"
+      ],
+      "text": "I start with what a probe or detector actually records and work backward to ask what physical arrangement could produce that result.",
+      "speaker": "Greg",
+      "location": "Final preface",
+      "tags": [
+        "method"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q8",
+      "program": "Double slit",
+      "order": 8,
+      "crossLinks": [
+        "L10"
+      ],
+      "text": "I use field to mean a quantity that can vary from place to place and over time.",
+      "speaker": "Greg",
+      "location": "Final preface",
+      "tags": [
+        "field"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    },
+    {
+      "id": "Q9",
+      "program": "Double slit",
+      "order": 9,
+      "crossLinks": [
+        "L10"
+      ],
+      "text": "Treat these as hypotheses and judge each by the evidence at its own scale.",
+      "speaker": "Greg",
+      "location": "Final preface",
+      "tags": [
+        "scale"
+      ],
+      "note": "",
+      "provenance": "Gregory Norris, quoted on the double-slit page"
+    }
+  ],
+  "collections": {
+    "gaps": {
+      "caption": "{shown} of {total} gaps shown. Rank = the review's dependence order. Severity is my judgment; decisiveness is the review's.",
+      "searchPlaceholder": "Search gaps, e.g. κ, gauge, n_B",
+      "searchFields": [
+        "id",
+        "name",
+        "missing",
+        "decisive",
+        "next",
+        "links",
+        "crossLinks"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "severity",
+          "label": "Severity",
+          "options": [
+            "All",
+            "Blocking",
+            "Important",
+            "Minor"
+          ],
+          "counts": true
+        },
+        {
+          "type": "select",
+          "field": "category",
+          "label": "Category",
+          "options": [
+            "All",
+            "Math",
+            "Physical consistency",
+            "Empirical",
+            "Conceptual/wording"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort by severity (default: dependence rank)",
+        "default": [
+          {
+            "field": "rank",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "severity",
+            "kind": "severity"
+          },
+          {
+            "field": "rank",
+            "kind": "number"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "rank",
+          "label": "Rank",
+          "class": "col-id"
+        },
+        {
+          "field": "name",
+          "label": "Gap",
+          "class": "col-wide"
+        },
+        {
+          "field": "missing",
+          "label": "What's missing",
+          "class": "col-wide"
+        },
+        {
+          "field": "severity",
+          "label": "Severity",
+          "toneMap": "severity",
+          "badge": true,
+          "class": "col-badge"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "class": "col-badge"
+        },
+        {
+          "field": "decisive",
+          "label": "Decisiveness",
+          "class": "col-wide"
+        },
+        {
+          "field": "next",
+          "label": "Resolution / next step",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Breaks link",
+          "class": "col-id"
+        }
+      ]
+    },
+    "links": {
+      "caption": "{shown} of {total} links shown.",
+      "searchPlaceholder": "Search the chain, e.g. visibility, gauge, kappa",
+      "searchFields": [
+        "id",
+        "claim",
+        "type",
+        "provenance",
+        "why",
+        "rating",
+        "gaps"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "rating",
+          "label": "Rating",
+          "counts": true,
+          "options": [
+            "All",
+            "Solid",
+            "Plausible",
+            "Weak",
+            "Missing"
+          ]
+        },
+        {
+          "type": "select",
+          "field": "type",
+          "label": "Type",
+          "options": [
+            "All",
+            "Observation",
+            "Formal result",
+            "Interpretation",
+            "Interpretation / ontology",
+            "Formal result / interpretation",
+            "Formal model / proposed ontology",
+            "Formal/interpretive hierarchy",
+            "Formal/interpretive critique",
+            "Interpretation / ontology / hypothesis"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by claim (default: chain order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "claim",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "Link",
+          "class": "col-id"
+        },
+        {
+          "field": "claim",
+          "label": "Claim",
+          "class": "col-wide"
+        },
+        {
+          "field": "type",
+          "label": "Type",
+          "class": "col-badge"
+        },
+        {
+          "field": "provenance",
+          "label": "Origin",
+          "class": "col-wide"
+        },
+        {
+          "field": "rating",
+          "label": "Rating",
+          "toneMap": "rating",
+          "badge": true,
+          "class": "col-badge"
+        },
+        {
+          "field": "why",
+          "label": "Why",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Gaps",
+          "class": "col-id"
+        }
+      ]
+    },
+    "strengths": {
+      "caption": "{shown} of {total} strengths shown.",
+      "searchPlaceholder": "Search strengths",
+      "searchFields": [
+        "id",
+        "title",
+        "reaches",
+        "stops"
+      ],
+      "filters": [],
+      "sort": {
+        "toggleLabel": "Sort A–Z by title (default: listed order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "title",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "title",
+          "label": "Strength",
+          "class": "col-wide"
+        },
+        {
+          "field": "reaches",
+          "label": "How far it reaches",
+          "class": "col-wide"
+        },
+        {
+          "field": "stops",
+          "label": "Where it stops",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Cross-links",
+          "class": "col-id"
+        }
+      ]
+    },
+    "steps": {
+      "caption": "{shown} of {total} steps shown.",
+      "searchPlaceholder": "Search the closing order",
+      "searchFields": [
+        "id",
+        "title",
+        "detail"
+      ],
+      "filters": [],
+      "sort": {
+        "toggleLabel": "Sort A–Z by step (default: closing order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "title",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "title",
+          "label": "Step",
+          "class": "col-wide"
+        },
+        {
+          "field": "detail",
+          "label": "Detail",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Cross-links",
+          "class": "col-id"
+        }
+      ]
+    },
+    "quotes": {
+      "caption": "{shown} of {total} quotes shown.",
+      "searchPlaceholder": "Search quotes",
+      "searchFields": [
+        "id",
+        "text",
+        "speaker",
+        "location",
+        "tags",
+        "note",
+        "provenance"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "speaker",
+          "label": "Source",
+          "counts": true,
+          "options": [
+            "All",
+            "review",
+            "Greg"
+          ]
+        },
+        {
+          "type": "select",
+          "field": "tags",
+          "label": "Tag",
+          "options": [
+            "All",
+            "question",
+            "interference",
+            "observation",
+            "path",
+            "field",
+            "excitation",
+            "program",
+            "method",
+            "scale"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by quote (default: listed order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "text",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "text",
+          "label": "Quote",
+          "class": "col-wide"
+        },
+        {
+          "field": "speaker",
+          "label": "Source",
+          "class": "col-badge"
+        },
+        {
+          "field": "location",
+          "label": "Location",
+          "class": "col-wide"
+        },
+        {
+          "field": "tags",
+          "label": "Tags",
+          "class": "col-where"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Cross-links",
+          "class": "col-id"
+        },
+        {
+          "field": "provenance",
+          "label": "Provenance",
+          "class": "col-wide"
+        }
+      ]
+    }
+  }
+}

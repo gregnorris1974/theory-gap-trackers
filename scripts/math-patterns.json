@@ -1,0 +1,438 @@
+[
+  {
+    "source": "mₙ = ħnπ√(T/μ)/(Lc²)",
+    "tex": "m_n = \\hbar n\\pi\\sqrt{T/\\mu}/(Lc^{2})"
+  },
+  {
+    "source": "m_mn = ħvj_mn/(Rc²)",
+    "tex": "m_{mn} = \\hbar v j_{mn}/(Rc^{2})"
+  },
+  {
+    "source": "d = 2/κ, ρ₀ = 2M²/κ, dρ₀ = 4M²/κ², T = 2M²κ",
+    "tex": "d = 2/\\kappa,\\ \\rho_0 = 2M^{2}/\\kappa,\\ d\\rho_0 = 4M^{2}/\\kappa^{2},\\ T = 2M^{2}\\kappa"
+  },
+  {
+    "source": "d = ∫sech²(κz) dz = 2/κ",
+    "tex": "d = \\int\\operatorname{sech}^{2}(\\kappa z)\\,dz = 2/\\kappa"
+  },
+  {
+    "source": "α = (m_A d)²/(4π dρ₀)",
+    "tex": "\\alpha = (m_A d)^{2}/(4\\pi\\, d\\rho_0)"
+  },
+  {
+    "source": "α⁻¹ = 16π(M/κ)²",
+    "tex": "\\alpha^{-1} = 16\\pi(M/\\kappa)^{2}"
+  },
+  {
+    "source": "g_i²/g_j² = d_jρ₀,j / d_iρ₀,i",
+    "tex": "g_i^{2}/g_j^{2} = d_j\\rho_{0},j / d_i\\rho_{0},i"
+  },
+  {
+    "source": "g_i² = 1/(d_iρ₀,_i)",
+    "tex": "g_i^{2} = 1/(d_i\\rho_{0},_{i})"
+  },
+  {
+    "source": "m_n = ħω_n/c²",
+    "tex": "m_n = \\hbar\\omega_n/c^{2}"
+  },
+  {
+    "source": "ħnπ√(T/μ)/(Lc²)",
+    "tex": "\\hbar n\\pi\\sqrt{T/\\mu}/(Lc^{2})"
+  },
+  {
+    "source": "m_A² = g₃²ρ₀",
+    "tex": "m_A^{2} = g_3^{2}\\rho_0"
+  },
+  {
+    "source": "f = 2 tan⁻¹(e^(κz))",
+    "tex": "f = 2\\tan^{-1}(e^{\\kappa z})"
+  },
+  {
+    "source": "(M²κ²/2) sin²f",
+    "tex": "(M^{2}\\kappa^{2}/2)\\sin^{2}f"
+  },
+  {
+    "source": "m c² = ∫T⁰⁰ d³x",
+    "tex": "mc^{2} = \\int T^{00}\\,d^{3}x"
+  },
+  {
+    "source": "E = ∫T⁰⁰ d³x",
+    "tex": "E = \\int T^{00}\\,d^{3}x"
+  },
+  {
+    "source": "α = Z₀g²/4πħ",
+    "tex": "\\alpha = Z_0 g^{2}/4\\pi\\hbar"
+  },
+  {
+    "source": "dρ₀ = 4M²/κ²",
+    "tex": "d\\rho_0 = 4M^{2}/\\kappa^{2}"
+  },
+  {
+    "source": "α ≈ 1.25×10⁻³",
+    "tex": "\\alpha \\approx 1.25\\times 10^{-3}"
+  },
+  {
+    "source": "m₀ d = 2s = 0.414",
+    "tex": "m_0 d = 2s = 0.414"
+  },
+  {
+    "source": "g_eff² ~ 1/ρ_s",
+    "tex": "g_{\\mathrm{eff}}^{2} \\sim 1/\\rho_s"
+  },
+  {
+    "source": "Jμ = X∂μY − Y∂μX",
+    "tex": "J_\\mu = X\\partial_\\mu Y - Y\\partial_\\mu X"
+  },
+  {
+    "source": "α = g₄²/4π",
+    "tex": "\\alpha = g_4^{2}/4\\pi"
+  },
+  {
+    "source": "E_n = ħω_n",
+    "tex": "E_n = \\hbar\\omega_n"
+  },
+  {
+    "source": "e^{+iωt}",
+    "tex": "e^{+i\\omega t}"
+  },
+  {
+    "source": "e^{−iωt}",
+    "tex": "e^{-i\\omega t}"
+  },
+  {
+    "source": "Q₊ = −Q₋",
+    "tex": "Q_{+} = -Q_{-}"
+  },
+  {
+    "source": "E₊ = E₋ > 0",
+    "tex": "E_{+} = E_{-} > 0"
+  },
+  {
+    "source": "E₊ = E₋",
+    "tex": "E_{+} = E_{-}"
+  },
+  {
+    "source": "E(+) = E(−)",
+    "tex": "E(+) = E(-)"
+  },
+  {
+    "source": "Q(+) = −Q(−)",
+    "tex": "Q(+) = -Q(-)"
+  },
+  {
+    "source": "m = ħω/c²",
+    "tex": "m = \\hbar\\omega/c^{2}"
+  },
+  {
+    "source": "dE/dQ = ω",
+    "tex": "dE/dQ = \\omega"
+  },
+  {
+    "source": "E = ħω",
+    "tex": "E = \\hbar\\omega"
+  },
+  {
+    "source": "T = κ²ρ₀",
+    "tex": "T = \\kappa^{2}\\rho_0"
+  },
+  {
+    "source": "T = 2M²κ",
+    "tex": "T = 2M^{2}\\kappa"
+  },
+  {
+    "source": "ρ₀ = 2M²/κ",
+    "tex": "\\rho_0 = 2M^{2}/\\kappa"
+  },
+  {
+    "source": "d = 2/κ",
+    "tex": "d = 2/\\kappa"
+  },
+  {
+    "source": "U ∝ sin²f",
+    "tex": "U \\propto \\sin^{2}f"
+  },
+  {
+    "source": "U(a)/a²",
+    "tex": "U(a)/a^{2}"
+  },
+  {
+    "source": "g² = d g₃²",
+    "tex": "g^{2} = d\\, g_3^{2}"
+  },
+  {
+    "source": "m_A = 1/d",
+    "tex": "m_A = 1/d"
+  },
+  {
+    "source": "M/κ = 2.86",
+    "tex": "M/\\kappa = 2.86"
+  },
+  {
+    "source": "M/κ ≈ 1.651",
+    "tex": "M/\\kappa \\approx 1.651"
+  },
+  {
+    "source": "m₀ d = 0.414",
+    "tex": "m_0 d = 0.414"
+  },
+  {
+    "source": "s = 1/2",
+    "tex": "s = 1/2"
+  },
+  {
+    "source": "a₀ > 0",
+    "tex": "a_0 > 0"
+  },
+  {
+    "source": "−¼F²",
+    "tex": "-\\tfrac{1}{4}F^{2}"
+  },
+  {
+    "source": "gAμJμ",
+    "tex": "g A_\\mu J^\\mu"
+  },
+  {
+    "source": "7.30×10⁻³",
+    "tex": "7.30\\times 10^{-3}"
+  },
+  {
+    "source": "λ_L = d",
+    "tex": "\\lambda_L = d"
+  },
+  {
+    "source": "m_γ = 0",
+    "tex": "m_\\gamma = 0"
+  },
+  {
+    "source": "s/(s + 1)",
+    "tex": "s/(s+1)"
+  },
+  {
+    "source": "Y → −Y",
+    "tex": "Y \\to -Y"
+  },
+  {
+    "source": "Q = ħ",
+    "tex": "Q = \\hbar"
+  },
+  {
+    "source": "2ħ",
+    "tex": "2\\hbar"
+  },
+  {
+    "source": "A²X²",
+    "tex": "A^{2}X^{2}"
+  },
+  {
+    "source": "m c²",
+    "tex": "mc^{2}"
+  },
+  {
+    "source": "mc²",
+    "tex": "mc^{2}"
+  },
+  {
+    "source": "k,λ",
+    "tex": "k,\\lambda"
+  },
+  {
+    "source": "g_strong/g_weak/e",
+    "tex": "g_{\\mathrm{strong}}/g_{\\mathrm{weak}}/e"
+  },
+  {
+    "source": "Tμν",
+    "tex": "T_{\\mu\\nu}"
+  },
+  {
+    "source": "U/f²",
+    "tex": "U/f^{2}"
+  },
+  {
+    "source": "AΩ",
+    "tex": "A\\Omega"
+  },
+  {
+    "source": "ψ₀",
+    "tex": "\\psi_0"
+  },
+  {
+    "source": "O(3)",
+    "tex": "O(3)"
+  },
+  {
+    "source": "U(1)",
+    "tex": "U(1)"
+  },
+  {
+    "source": "M/κ",
+    "tex": "M/\\kappa"
+  },
+  {
+    "source": "dρ₀",
+    "tex": "d\\rho_0"
+  },
+  {
+    "source": "g₄²",
+    "tex": "g_4^{2}"
+  },
+  {
+    "source": "1/d",
+    "tex": "1/d"
+  },
+  {
+    "source": "g₄",
+    "tex": "g_4"
+  },
+  {
+    "source": "ρ₀",
+    "tex": "\\rho_0"
+  },
+  {
+    "source": "m₀",
+    "tex": "m_0"
+  },
+  {
+    "source": "½",
+    "tex": "\\tfrac{1}{2}"
+  },
+  {
+    "source": "I(φ) = I_A + I_B + b + 2√(I_A I_B) Re(mγe^{iφ})",
+    "tex": "I(\\varphi) = I_A + I_B + b + 2\\sqrt{I_A I_B}\\,\\operatorname{Re}(m\\gamma e^{i\\varphi})"
+  },
+  {
+    "source": "⟨e^{iδ}⟩ = e^{iμ − σ²/2}",
+    "tex": "\\langle e^{i\\delta}\\rangle = e^{i\\mu - \\sigma^{2}/2}"
+  },
+  {
+    "source": "δ_extra = κ∫n_B(t)dt",
+    "tex": "\\delta_{\\mathrm{extra}} = \\kappa\\int n_B(t)\\,dt"
+  },
+  {
+    "source": "δ_extra = κ∫n_B dt",
+    "tex": "\\delta_{\\mathrm{extra}} = \\kappa\\int n_B\\,dt"
+  },
+  {
+    "source": "(□ + M²)χ = −gψ̄ψ",
+    "tex": "(\\square + M^{2})\\chi = -g\\bar{\\psi}\\psi"
+  },
+  {
+    "source": "∫⟨χ_B(t)⟩dt",
+    "tex": "\\int\\langle\\chi_B(t)\\rangle\\,dt"
+  },
+  {
+    "source": "γ = Tr(U_Aρ_D U_B†)",
+    "tex": "\\gamma = \\operatorname{Tr}(U_A\\rho_D U_B^{\\dagger})"
+  },
+  {
+    "source": "∂ₜρ + ∇·J = 0",
+    "tex": "\\partial_t\\rho + \\nabla\\cdot J = 0"
+  },
+  {
+    "source": "κ∫n_B dt",
+    "tex": "\\kappa\\int n_B\\,dt"
+  },
+  {
+    "source": "gχψ̄ψ",
+    "tex": "g\\chi\\bar{\\psi}\\psi"
+  },
+  {
+    "source": "ψ = u + iv",
+    "tex": "\\psi = u + iv"
+  },
+  {
+    "source": "g−2",
+    "tex": "g-2"
+  },
+  {
+    "source": "n_B",
+    "tex": "n_B"
+  },
+  {
+    "source": "I_A",
+    "tex": "I_A"
+  },
+  {
+    "source": "I_B",
+    "tex": "I_B"
+  },
+  {
+    "source": "δ_extra",
+    "tex": "\\delta_{\\mathrm{extra}}"
+  },
+  {
+    "source": "σ²",
+    "tex": "\\sigma^{2}"
+  },
+  {
+    "source": "α",
+    "tex": "\\alpha"
+  },
+  {
+    "source": "γ",
+    "tex": "\\gamma"
+  },
+  {
+    "source": "δ",
+    "tex": "\\delta"
+  },
+  {
+    "source": "θ",
+    "tex": "\\theta"
+  },
+  {
+    "source": "κ",
+    "tex": "\\kappa"
+  },
+  {
+    "source": "λ",
+    "tex": "\\lambda"
+  },
+  {
+    "source": "μ",
+    "tex": "\\mu"
+  },
+  {
+    "source": "ν",
+    "tex": "\\nu"
+  },
+  {
+    "source": "π",
+    "tex": "\\pi"
+  },
+  {
+    "source": "ρ",
+    "tex": "\\rho"
+  },
+  {
+    "source": "σ",
+    "tex": "\\sigma"
+  },
+  {
+    "source": "φ",
+    "tex": "\\varphi"
+  },
+  {
+    "source": "χ",
+    "tex": "\\chi"
+  },
+  {
+    "source": "ψ",
+    "tex": "\\psi"
+  },
+  {
+    "source": "ω",
+    "tex": "\\omega"
+  },
+  {
+    "source": "Ω",
+    "tex": "\\Omega"
+  },
+  {
+    "source": "ħ",
+    "tex": "\\hbar"
+  },
+  {
+    "source": "g²",
+    "tex": "g^{2}"
+  }
+]
