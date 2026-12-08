@@ -1,0 +1,15 @@
+{
+  "name": "Theory Gap Trackers",
+  "baseUrl": "https://gregnorris1974.github.io/theory-gap-trackers",
+  "repository": "https://github.com/gregnorris1974/theory-gap-trackers",
+  "author": "Gregory Norris",
+  "books": ["Hypotheses Non Fingo", "Fields of Reality"],
+  "description": "Logic chains, strengths, and open gaps for Gregory Norris's field framework, double-slit program, and mass-gap exchange.",
+  "homeLede": "Gregory Norris, neurologist and author of Hypotheses Non Fingo and Fields of Reality, shares three analyses of programs he is working through. Each page keeps the argument in order: the logic chain, what holds, and the gaps that are still open.",
+  "trackers": ["field-framework", "double-slit", "mass-gap"],
+  "quotes": {
+    "title": "Quotes",
+    "navLabel": "Quotes",
+    "summary": "Quotes from the field framework, double-slit program, and mass-gap exchange, filterable by program, source, and tag."
+  }
+}

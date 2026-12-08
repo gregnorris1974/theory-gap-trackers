@@ -1,0 +1,1431 @@
+{
+  "id": "field-framework",
+  "program": "Field framework",
+  "title": "Field Framework: Logic Chain, Strengths & Gaps",
+  "summary": "Where the Dirac-sea / drumhead / domain-wall program stands: the reasoning step by step, what holds up, and 21 open gaps with a suggested order to close them.",
+  "navLabel": "Field Framework",
+  "toc": [
+    {
+      "id": "blocking",
+      "label": "Most blocking gaps"
+    },
+    {
+      "id": "logic-chain",
+      "label": "Logic chain"
+    },
+    {
+      "id": "strengths",
+      "label": "Strengths"
+    },
+    {
+      "id": "gap-tracker",
+      "label": "Gap tracker"
+    },
+    {
+      "id": "claims",
+      "label": "Claimed resolved: does it hold?"
+    },
+    {
+      "id": "order",
+      "label": "Suggested order to close them"
+    },
+    {
+      "id": "quotes",
+      "label": "Quotes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "blocking",
+      "heading": "Most blocking gaps",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "danger",
+          "lead": "The α route is broken, and no particle has been built yet.",
+          "body": "The domain-wall model computes its defect thickness, stiffness and tension exactly. But the step that would turn those into α fails: the wall's own gauge-mode spectrum gives m₀ d = 0.414, not the assumed 1. The bulk coupling g₄ is still an input. For mass, the wall is infinite and the chosen potential can't support Q-balls, so there's no finite particle and no fermion."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "B1: The m_A = 1/d assumption contradicts the Pöschl–Teller spectrum of the same wall (l.1880, l.1970).",
+            "B2: It's undecided whether the physical photon is the bulk mode or the wall-localized mode, and that decides whether α can be derived at all (l.2116).",
+            "B3: g₄ is free, so α = g₄²/4π is an input (l.2122).",
+            "B4 + B5: There's no stable finite 3D lump, and the sine-Gordon potential rules out Q-balls (l.1736, l.2023).",
+            "B6: No spinor sector, so no contact with the electron (l.2138)."
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gap count: 6 blocking, 9 important, 6 minor (21 total). 16 come from the chat itself, 4 from both the chat and my reading, and 1 from my reading alone."
+        }
+      ]
+    },
+    {
+      "id": "logic-chain",
+      "heading": "Logic chain",
+      "caption": "Ratings: Solid = exact or correctly diagnosed in the chat. Plausible = reasonable but analogical or dependent on choices. Weak = assumed, conventional, or contradicted. Missing = not done.",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "links"
+        },
+        {
+          "type": "text",
+          "text": "In short: the chain is solid through the conceptual mapping (L1), conjugate-mode charge (L4) and the exact wall calculation (L7). It weakens where numerical constants enter. The mass formulas (L3) carry free scales, charge magnitude (L5) is a convention, and the α step (L8) is contradicted by the mode spectrum. The links to a finite particle (L10) and to the electron (L11) are missing."
+        },
+        {
+          "type": "equation",
+          "label": "(L8)",
+          "tex": "\\alpha = \\dfrac{(m_A d)^{2}}{4\\pi \\, d\\rho_{0}} \\;\\Longrightarrow\\; (\\text{if } m_A d = 1)\\; \\alpha^{-1} = 16\\pi (M/\\kappa)^{2}"
+        }
+      ]
+    },
+    {
+      "id": "strengths",
+      "heading": "Strengths",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "strengths"
+        }
+      ]
+    },
+    {
+      "id": "gap-tracker",
+      "heading": "Gap tracker",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "gaps"
+        }
+      ]
+    },
+    {
+      "id": "claims",
+      "heading": "Claimed resolved: does it hold?",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "claims"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "heading": "Suggested order to close them",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "steps"
+        },
+        {
+          "type": "quoteRef",
+          "id": "Q1"
+        }
+      ]
+    },
+    {
+      "id": "quotes",
+      "heading": "Quotes",
+      "blocks": [
+        {
+          "type": "collection",
+          "name": "quotes"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "L1",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [],
+      "premise": "The framework is a symmetry/classification scaffold.",
+      "step": "Diagnosis: without a Lagrangian no spectra, masses or couplings can be computed.",
+      "conclusion": "Masses and couplings are 'derivable in principle, but not yet numerically'.",
+      "rating": "Solid",
+      "why": "The later audits agree with this diagnosis (l.2094).",
+      "gaps": "—",
+      "tone": "success"
+    },
+    {
+      "id": "L2",
+      "program": "Field framework",
+      "order": 2,
+      "crossLinks": [
+        "B6",
+        "I8"
+      ],
+      "premise": "Fields are primary. X = Y = 0 is the Dirac sea level, a neutral equilibrium reference.",
+      "step": "Photons are free traveling waves; charged massive particles are tensioned standing resonant modes.",
+      "conclusion": "m c² = energy of a standing resonant mode.",
+      "rating": "Plausible",
+      "why": "A coherent conceptual map, but stated by analogy (string instrument, drumhead) and so far only for scalars.",
+      "gaps": "B6, I8"
+    },
+    {
+      "id": "L3",
+      "program": "Field framework",
+      "order": 3,
+      "crossLinks": [
+        "I3",
+        "I5",
+        "M6"
+      ],
+      "premise": "Toy Lagrangian: string or membrane kinetic terms plus −¼F² + gAμJμ, with fixed-end boundary conditions.",
+      "step": "Solve standing modes and set the mode energy E_n = ħω_n (one quantum).",
+      "conclusion": "m_n = ħω_n/c², e.g. ħnπ√(T/μ)/(Lc²).",
+      "rating": "Plausible",
+      "why": "The algebra is right, but the inputs L, R, T, μ are free, and the coupling term isn't gauge invariant.",
+      "gaps": "I3, I5, M6"
+    },
+    {
+      "id": "L4",
+      "program": "Field framework",
+      "order": 4,
+      "crossLinks": [
+        "I9"
+      ],
+      "premise": "Conjugate modes: Y → −Y, or e^{+iωt} vs e^{−iωt}.",
+      "step": "The Noether charge is linear in the phase velocity; energy is quadratic.",
+      "conclusion": "Q₊ = −Q₋ while E₊ = E₋ > 0: antimatter is opposite orientation, not negative energy.",
+      "rating": "Solid",
+      "why": "Exact within the model. The final audit lists it among what survives (l.2015).",
+      "gaps": "I9",
+      "tone": "success"
+    },
+    {
+      "id": "L5",
+      "program": "Field framework",
+      "order": 5,
+      "crossLinks": [
+        "I2",
+        "I3"
+      ],
+      "premise": "One quantum per mode: E = ħω.",
+      "step": "Compute the Noether charge of that mode.",
+      "conclusion": "Q = ħ (or 2ħ depending on convention): 'charge magnitude derived'.",
+      "rating": "Weak",
+      "why": "It's a normalization convention (l.2141). A discrete elementary charge isn't shown.",
+      "gaps": "I2, I3",
+      "tone": "warning"
+    },
+    {
+      "id": "L6",
+      "program": "Field framework",
+      "order": 6,
+      "crossLinks": [
+        "I1",
+        "M6"
+      ],
+      "premise": "The membrane is a slab of thickness d in 3+1D.",
+      "step": "Integrate the bulk gauge kinetic term over z; use the Higgs/Meissner relation m_A² = g₃²ρ₀.",
+      "conclusion": "g² = d g₃², so α = (m_A d)²/(4π dρ₀).",
+      "rating": "Plausible",
+      "why": "The reduction is correct, but it relies on the z-independent approximation, and the single-mode stiffness was later found not to be intensive (l.839).",
+      "gaps": "I1, M6"
+    },
+    {
+      "id": "L7",
+      "program": "Field framework",
+      "order": 7,
+      "crossLinks": [
+        "I6",
+        "M5"
+      ],
+      "premise": "O(3) sigma-model Lagrangian with potential (M²κ²/2) sin²f, gauge invariant.",
+      "step": "Exact domain-wall solution f = 2 tan⁻¹(e^(κz)); integrate the profile.",
+      "conclusion": "d = 2/κ, ρ₀ = 2M²/κ, dρ₀ = 4M²/κ², T = 2M²κ, BPS relation T = κ²ρ₀.",
+      "rating": "Solid",
+      "why": "Checked line by line in the final review (l.1886–1902). The potential and thickness convention are choices, though.",
+      "gaps": "I6, M5",
+      "tone": "success"
+    },
+    {
+      "id": "L8",
+      "program": "Field framework",
+      "order": 8,
+      "crossLinks": [
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "premise": "Assume the slab localizes the lightest gauge mode with m_A = 1/d.",
+      "step": "Substitute into α = (m_A d)²/(4π dρ₀).",
+      "conclusion": "α⁻¹ = 16π(M/κ)², target M/κ ≈ 1.651.",
+      "rating": "Weak",
+      "why": "Fails. The Pöschl–Teller bound-state mass gives m₀ d = 0.414. If m_A is the local Higgs mass, the formula is just α = g₄²/4π.",
+      "gaps": "B1, B2, B3",
+      "tone": "warning"
+    },
+    {
+      "id": "L9",
+      "program": "Field framework",
+      "order": 9,
+      "crossLinks": [
+        "M1",
+        "B1"
+      ],
+      "premise": "Each gauge sector has its own defect thickness and stiffness.",
+      "step": "Apply the same reduction per sector.",
+      "conclusion": "g_i²/g_j² = d_jρ₀,j / d_iρ₀,i.",
+      "rating": "Plausible",
+      "why": "Structural only. No non-Abelian solution, and it inherits the m_A = 1/d assumption.",
+      "gaps": "M1, B1"
+    },
+    {
+      "id": "L10",
+      "program": "Field framework",
+      "order": 10,
+      "crossLinks": [
+        "B4",
+        "B5",
+        "I4"
+      ],
+      "premise": "Rest energy is the energy needed to sustain a localized, internally dynamic configuration ('idling engine').",
+      "step": "Cite Q-balls; the wall tension T = 2M²κ.",
+      "conclusion": "m c² = ∫T⁰⁰ d³x for a finite stable configuration.",
+      "rating": "Missing",
+      "why": "The wall is infinite, and the sine-Gordon potential doesn't support Q-balls (l.2023).",
+      "gaps": "B4, B5, I4",
+      "tone": "danger"
+    },
+    {
+      "id": "L11",
+      "program": "Field framework",
+      "order": 11,
+      "crossLinks": [
+        "B6",
+        "I5",
+        "M2"
+      ],
+      "premise": "A particle is a field configuration.",
+      "step": "No spinor field is introduced.",
+      "conclusion": "Electron mass and Dirac structure.",
+      "rating": "Missing",
+      "why": "The whole construction is scalar (l.2138).",
+      "gaps": "B6, I5, M2",
+      "tone": "danger"
+    },
+    {
+      "id": "L12",
+      "program": "Field framework",
+      "order": 12,
+      "crossLinks": [
+        "B2",
+        "I1",
+        "I7"
+      ],
+      "premise": "Stiffness vanishes away from the defect.",
+      "step": "Separate confinement of the charged resonance from confinement of the EM field.",
+      "conclusion": "The exterior EM field stays massless, so long-range electromagnetism survives.",
+      "rating": "Weak",
+      "why": "Proposed but not calculated. A 3D-propagating gauge field may not reduce to a local 2D Maxwell action (l.1823).",
+      "gaps": "B2, I1, I7",
+      "tone": "warning"
+    }
+  ],
+  "strengths": [
+    {
+      "id": "S1",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [],
+      "title": "Exact, checkable defect calculation",
+      "detail": "The domain-wall profile, d = 2/κ, ρ₀ = 2M²/κ and T = 2M²κ are closed-form, and the final review verified each one.",
+      "where": "l.1593–1645; verification table l.1886–1900; audit S1 l.2160"
+    },
+    {
+      "id": "S2",
+      "program": "Field framework",
+      "order": 2,
+      "crossLinks": [],
+      "title": "BPS relation T = κ²ρ₀",
+      "detail": "Links the energy cost of sustaining the defect to its phase stiffness. Exact because the wall saturates a Bogomolny bound.",
+      "where": "l.1728; l.1902; audit S2 l.2162"
+    },
+    {
+      "id": "S3",
+      "program": "Field framework",
+      "order": 3,
+      "crossLinks": [],
+      "title": "Clean photon / particle / antimatter mapping",
+      "detail": "Photon = traveling wave, particle = standing mode, antimatter = conjugate orientation with positive energy, Dirac sea = neutral reference. Consistent with E(+) = E(−), Q(+) = −Q(−).",
+      "where": "l.24–64; corrections table l.1121–1129; audit S3 l.2164"
+    },
+    {
+      "id": "S4",
+      "program": "Field framework",
+      "order": 4,
+      "crossLinks": [],
+      "title": "Charge conjugation emerges, not imposed",
+      "detail": "Q₊ = −Q₋ with E₊ = E₋ follows from phase rotation in internal field space.",
+      "where": "l.1738–1777; audit S10 l.2178"
+    },
+    {
+      "id": "S5",
+      "program": "Field framework",
+      "order": 5,
+      "crossLinks": [],
+      "title": "Self-auditing at every stage",
+      "detail": "Each stage named its own failure point: no Lagrangian → build one; parameters undetermined → build a condensate; m_A = 1/d assumed → compute the mode spectrum.",
+      "where": "Audit of existing derivation l.1525–1547; audit S4 l.2166"
+    },
+    {
+      "id": "S6",
+      "program": "Field framework",
+      "order": 6,
+      "crossLinks": [],
+      "title": "Gauge-invariant Lagrangian correctly fixed",
+      "detail": "The Next Stage report replaced the non-invariant linear coupling with the covariant-derivative form.",
+      "where": "l.1573–1581; audit S7 l.2172"
+    },
+    {
+      "id": "S7",
+      "program": "Field framework",
+      "order": 7,
+      "crossLinks": [],
+      "title": "α problem reduced to one dimensionless ratio",
+      "detail": "'Derive 137' became 'derive M/κ', either 1.65 or 2.86 depending on which identification holds.",
+      "where": "l.1668; audit S5 l.2168"
+    },
+    {
+      "id": "S8",
+      "program": "Field framework",
+      "order": 8,
+      "crossLinks": [],
+      "title": "Solvable enough to be falsified",
+      "detail": "The Pöschl–Teller spectrum let the model test its own α assumption and find it wrong. The s = 1/2 alternative gives a concrete tuning target, M/κ = 2.86.",
+      "where": "l.1930–2003; l.2035; audit S6 l.2170"
+    },
+    {
+      "id": "S9",
+      "program": "Field framework",
+      "order": 9,
+      "crossLinks": [],
+      "title": "Honest about modeling choices",
+      "detail": "The Next Stage report says outright that the potential, stiffness parameters and thickness convention are choices, not established vacuum properties.",
+      "where": "l.1692; l.1862; audit S8 l.2174"
+    },
+    {
+      "id": "S10",
+      "program": "Field framework",
+      "order": 10,
+      "crossLinks": [],
+      "title": "Right literature for stable lumps",
+      "detail": "Q-balls and Friedberg–Lee–Sirlin lumps are the right class of models for a stable finite configuration, even though the specific potential doesn't support Q-balls.",
+      "where": "l.1781–1809; audit S9 l.2176"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "B1",
+      "name": "m_A = 1/d fails against the wall's own gauge spectrum",
+      "missing": "The α formula assumes the gauge mass equals the inverse slab thickness. The wall's Pöschl–Teller spectrum gives m₀ d = 2s = 0.414, not 1; the general formula then gives α ≈ 1.25×10⁻³ instead of 7.30×10⁻³. Three candidate masses (local Higgs mass M, bound-state m₀, 1/d) differ.",
+      "where": "“the assumption m_A = 1/d is not merely unproven — it is inconsistent” (l.1880); Pöschl–Teller result (l.1930–1980); status ✗ (l.2050)",
+      "severity": "Blocking",
+      "category": "Physical consistency",
+      "next": "Decide which m_A enters the 4D α. If you want the formula to hold, test the s = 1/2 tuning, whose alternative target is M/κ = 2.86 (l.2035), or find a background where the lightest gauge mode has mass 1/d.",
+      "links": "L8",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [
+        "L8"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "Bulk photon vs. wall-localized photon undecided",
+      "missing": "If the photon is the 4D bulk mode, wall parameters don't determine α. If it is the wall-localized mode, its coupling is a dimensionful 2+1D coupling, not the 4D α. This decides whether the program can derive α at all.",
+      "where": "“These two options cannot both be true” (l.2116); bulk vs. wall distinction (l.2033; Next Stage §9, l.1813–1827)",
+      "severity": "Blocking",
+      "category": "Physical consistency",
+      "next": "Write one explicit bulk-plus-wall action and state which mode couples to charged matter. Then show the bulk photon stays massless and the wall mode is heavy or decoupled (G3 of the chat).",
+      "links": "L8, L12",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 2,
+      "crossLinks": [
+        "L8",
+        "L12"
+      ]
+    },
+    {
+      "id": "B3",
+      "name": "g₄ is a free input, so α is an input",
+      "missing": "The wall fixes dρ₀ = 4M²/κ² but not the bulk gauge coupling g₄. In the Lagrangian, g₄ sits in front of −¼F², so α = g₄²/4π is put in by hand.",
+      "where": "“If g₄ remains a free input, α is an input” (l.2122); “does not fix g₄” (l.2021, l.2070)",
+      "severity": "Blocking",
+      "category": "Math",
+      "next": "Find a normalization condition (topological quantization, anomaly matching, or a 4D gauge kinetic term fixed by the defect) that ties g₄ to M/κ. If none exists, state that α is not predicted.",
+      "links": "L8, L9",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 3,
+      "crossLinks": [
+        "L8",
+        "L9"
+      ]
+    },
+    {
+      "id": "B4",
+      "name": "No stable finite 3D particle",
+      "missing": "The domain wall is infinite in two directions, and its tension is per unit area. A particle needs a finite lump that neither collapses nor disperses. A closed wall, skyrmion, Q-ball, or Friedberg–Lee–Sirlin lump is proposed but none is built.",
+      "where": "“to construct a finite configuration that does not collapse or disperse” (l.1736); G5 (l.2126)",
+      "severity": "Blocking",
+      "category": "Math",
+      "next": "Pick one lump type, e.g. a Friedberg–Lee–Sirlin two-field lump, and solve for a finite, stable energy E = ∫T⁰⁰ d³x.",
+      "links": "L10",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 4,
+      "crossLinks": [
+        "L10"
+      ]
+    },
+    {
+      "id": "B5",
+      "name": "Sine-Gordon potential cannot support Q-balls",
+      "missing": "The Q-ball precedent for the 'idling-engine' rest energy doesn't apply: U ∝ sin²f is monotonic in U/f², so it fails Coleman's stability condition.",
+      "where": "“No Q-balls exist in this potential” (l.2023); G6 (l.2129); logic chain step 8 ✗ (l.2102)",
+      "severity": "Blocking",
+      "category": "Math",
+      "next": "Replace or extend the potential with one that has a local minimum of U(a)/a² at a₀ > 0, e.g. the Friedberg–Lee–Sirlin form (l.2037), then recheck that the wall results survive.",
+      "links": "L10",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 5,
+      "crossLinks": [
+        "L10"
+      ]
+    },
+    {
+      "id": "B6",
+      "name": "No spinor/fermion sector",
+      "missing": "Every model in the chain is scalar or O(3). Electron mass needs spin ½, Dirac structure, and a mechanism that localizes a fermion on the defect.",
+      "where": "“The entire construction is scalar” (l.2138); status “Spinor/fermion sector — Not yet included” (l.1415)",
+      "severity": "Blocking",
+      "category": "Physical consistency",
+      "next": "Add a Dirac field coupled to the wall and check for Jackiw–Rossi zero modes, as the chat suggests (l.2138).",
+      "links": "L2, L11",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 6,
+      "crossLinks": [
+        "L2",
+        "L11"
+      ]
+    },
+    {
+      "id": "I1",
+      "name": "Gauge-field localization on the wall not implemented",
+      "missing": "The 2+1D → 3+1D reduction uses a z-independent bulk field and a thin-slab integral. Published models with field-dependent gauge kinetic terms are cited but not used.",
+      "where": "“The bulk field is approximately z-independent inside the slab” (l.776); G3 (l.2118); “dimensional reduction … needs a careful treatment” (l.1433)",
+      "severity": "Important",
+      "category": "Math",
+      "next": "Write a gauge kinetic function that depends on the wall profile, do the 4D mode expansion, and read off the effective 4D coupling.",
+      "links": "L6, L12",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 7,
+      "crossLinks": [
+        "L6",
+        "L12"
+      ]
+    },
+    {
+      "id": "I2",
+      "name": "Charge magnitude not quantized",
+      "missing": "Q = ħ (or 2ħ) comes from assigning one quantum of energy to one mode. It is a normalization choice, not a proof of a discrete elementary charge.",
+      "where": "“That is a normalization convention, not a derivation of elementary charge” (l.2141); “Classical phase evolution alone does not establish a minimum elementary charge” (l.1779)",
+      "severity": "Important",
+      "category": "Math",
+      "next": "Canonically quantize the field, write the commutators, and show the charge spectrum is discrete in units of one fundamental charge.",
+      "links": "L5",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 8,
+      "crossLinks": [
+        "L5"
+      ]
+    },
+    {
+      "id": "I3",
+      "name": "Toy Lagrangian's coupling is not gauge invariant",
+      "missing": "The early coupling gAμJμ has Jμ = X∂μY − Y∂μX, which transforms under U(1) phase rotations, and the Lagrangian has no A²X² term. The Next Stage covariant-derivative form fixes this, but the progress report still counts the early toy as done.",
+      "where": "“which was missing from the original linear interaction” (l.1581); audit S7 (l.2172); early Lagrangian (l.113–118)",
+      "severity": "Important",
+      "category": "Physical consistency",
+      "next": "Retire the linear-coupling toy or rewrite it with the covariant derivative. My judgment: the standing-mode mass results don't depend on the coupling term, but anything about charge or coupling does.",
+      "links": "L3, L5",
+      "source": "Both",
+      "program": "Field framework",
+      "order": 9,
+      "crossLinks": [
+        "L3",
+        "L5"
+      ]
+    },
+    {
+      "id": "I4",
+      "name": "Wall tension not linked to particle rest energy",
+      "missing": "T = κ²ρ₀ is exact, but T is energy per area. Nothing maps it to mc² per particle, and the chat doesn't say whether a particle is a closed wall, a wall bounded by a string, or a separate lump.",
+      "where": "“the map from T (per area) to mc² (per particle) is missing” (l.2133)",
+      "severity": "Important",
+      "category": "Conceptual/wording",
+      "next": "Once a finite lump exists (B4), compute its total energy and express it in terms of T and ρ₀.",
+      "links": "L10",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 10,
+      "crossLinks": [
+        "L10"
+      ]
+    },
+    {
+      "id": "I5",
+      "name": "Standing-mode mass depends on free scales",
+      "missing": "mₙ = ħnπ√(T/μ)/(Lc²) and m_mn = ħvj_mn/(Rc²) depend on string length L, radius R, tension and density. These are inputs, so the formula fixes no particle mass. The E = ħω step is the single-quantum rule for a harmonic mode.",
+      "where": "“but k,λ are still parameters, not derived constants” (l.43); mass formulas (l.200–203, l.568–571); Q-ball relation dE/dQ = ω (l.1803)",
+      "severity": "Important",
+      "category": "Math",
+      "next": "Let a self-stabilized lump set its own size, then compute E(Q) along its family of solutions and test E = ħω against dE/dQ = ω.",
+      "links": "L3, L11",
+      "source": "Both",
+      "program": "Field framework",
+      "order": 11,
+      "crossLinks": [
+        "L3",
+        "L11"
+      ]
+    },
+    {
+      "id": "I6",
+      "name": "Domain-wall potential and parameters are chosen, not derived",
+      "missing": "The O(3) potential, the stiffness M and the restoring scale κ are modeling choices. The results are exact within the model but don't show that nature uses it.",
+      "where": "“modeling choices, not independently established properties of the physical vacuum” (l.1862); S8 (l.2174)",
+      "severity": "Important",
+      "category": "Conceptual/wording",
+      "next": "State which symmetries or deeper field content fix the form of the potential. Or show which results are independent of that choice.",
+      "links": "L7",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 12,
+      "crossLinks": [
+        "L7"
+      ]
+    },
+    {
+      "id": "I7",
+      "name": "No falsifiable prediction",
+      "missing": "No experimental discriminator exists yet.",
+      "where": "“Experimental predictions — Not yet available” (l.1417); “The framework has no experimental predictions yet beyond structural consistency” (l.1445); G13 (l.2152)",
+      "severity": "Important",
+      "category": "Empirical",
+      "next": "Look for a prediction that differs from the Standard Model, e.g. a massive wall-localized gauge mode or a deviation in a Coulomb test, and state what would rule the framework out.",
+      "links": "L9, L12",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 13,
+      "crossLinks": [
+        "L9",
+        "L12"
+      ]
+    },
+    {
+      "id": "I8",
+      "name": "Lorentz invariance of the membrane picture unchecked",
+      "missing": "A 2D membrane in 3D space picks out directions. The toy Lagrangians use non-relativistic membrane variables.",
+      "where": "G10 (l.2143); “Relativistic consistency” listed as a requirement (l.1858)",
+      "severity": "Important",
+      "category": "Physical consistency",
+      "next": "Write the relativistic worldvolume action and check 4D Lorentz symmetry, or show how the wall's preferred frame is unobservable.",
+      "links": "L2, L6",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 14,
+      "crossLinks": [
+        "L2",
+        "L6"
+      ]
+    },
+    {
+      "id": "I9",
+      "name": "Map to standard QFT (Dirac sea, CPT, crossing) not made",
+      "missing": "Reinterpreting the Dirac sea avoids negative energies conceptually, but nothing shows it reproduces crossing symmetry, CPT, or the standard antiparticle results.",
+      "where": "G14 (l.2154); Dirac-sea correction (l.54–64)",
+      "severity": "Important",
+      "category": "Physical consistency",
+      "next": "Write down how conjugate modes reproduce the standard antiparticle relations, and flag any point where they differ.",
+      "links": "L4",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 15,
+      "crossLinks": [
+        "L4"
+      ]
+    },
+    {
+      "id": "M1",
+      "name": "Non-Abelian hierarchy is structural only",
+      "missing": "g_i² = 1/(d_iρ₀,_i) says coupling ratios are stiffness ratios, but it predicts no ratio, and no non-Abelian wall solution or mode spectrum exists.",
+      "where": "“it does not yet predict the ratios; it predicts that the ratios are stiffness ratios” (l.1015); G11 (l.2148)",
+      "severity": "Minor",
+      "category": "Math",
+      "next": "Solve a non-Abelian wall, compute its bound modes, and compare with the observed g_strong/g_weak/e ratios.",
+      "links": "L9",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 16,
+      "crossLinks": [
+        "L9"
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "CP violation not addressed",
+      "missing": "The only complex phase is a global U(1) phase. CP violation needs a θ-term, a complex coupling, or a multi-defect setup.",
+      "where": "“CP violation — Not yet addressed” (l.1416); G12 (l.2150)",
+      "severity": "Minor",
+      "category": "Physical consistency",
+      "next": "Defer until the fermion sector exists, then test whether a θ-term can be added consistently.",
+      "links": "L11",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 17,
+      "crossLinks": [
+        "L11"
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "Gravity coupling never developed",
+      "missing": "The opening summary says gravity coupling is conceptually derivable but needs a relation between field energy and metric response. It never comes back.",
+      "where": "“Gravity coupling: conceptually yes, but needs relation between field energy and metric response” (l.74)",
+      "severity": "Minor",
+      "category": "Conceptual/wording",
+      "next": "Couple the defect's stress-energy Tμν to the metric and see whether the standing-mode energy sources curvature correctly.",
+      "links": "—",
+      "source": "Transcript",
+      "program": "Field framework",
+      "order": 18,
+      "crossLinks": []
+    },
+    {
+      "id": "M4",
+      "name": "Vacuum-impedance and topological routes not carried through",
+      "missing": "Both are proposed as ways to fix dρ₀. The topological route still needs the defect area AΩ, and the impedance route is said to be circular once units are absorbed.",
+      "where": "“neither has been carried through” (l.1442); routes (a)–(c) (l.948–988)",
+      "severity": "Minor",
+      "category": "Math",
+      "next": "Drop them, or finish one. My judgment: l.984–985 writes α = Z₀g²/4πħ, which already contains g², so that route can't fix α on its own.",
+      "links": "L8",
+      "source": "Both",
+      "program": "Field framework",
+      "order": 19,
+      "crossLinks": [
+        "L8"
+      ]
+    },
+    {
+      "id": "M5",
+      "name": "Thickness convention",
+      "missing": "d = ∫sech²(κz) dz = 2/κ is one convention for effective thickness. A different definition would change dρ₀.",
+      "where": "“Define the effective slab thickness using the integrated condensate profile” (l.1610); “thickness convention … were modeling choices” (l.1862)",
+      "severity": "Minor",
+      "category": "Conceptual/wording",
+      "next": "Tie d to a physical length, such as the width of the gauge-mode profile ψ₀, so the convention drops out.",
+      "links": "L7",
+      "source": "Both",
+      "program": "Field framework",
+      "order": 20,
+      "crossLinks": [
+        "L7"
+      ]
+    },
+    {
+      "id": "M6",
+      "name": "Overstated status labels",
+      "missing": "Early tables say 'Derived' for mass formulas and 'Toy-derived' for the single-mode coupling. Later steps withdrew both: the single-mode stiffness isn't intensive, and m_A = 1/d fails. The progress report also claims 'a structural formula for the fine-structure constant'.",
+      "where": "“Mass formula … Derived” (l.681); “was misleading” (l.839); “a structural formula for the fine-structure constant” (l.1081)",
+      "severity": "Minor",
+      "category": "Conceptual/wording",
+      "next": "Use one status vocabulary throughout: exact in model / conditional / assumed / not derived.",
+      "links": "L3, L6",
+      "source": "My judgment",
+      "program": "Field framework",
+      "order": 21,
+      "crossLinks": [
+        "L3",
+        "L6"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [],
+      "claim": "Domain-wall results d = 2/κ, ρ₀ = 2M²/κ, T = κ²ρ₀",
+      "where": "l.1617–1728",
+      "verdict": "Holds. Verified exactly (l.1886–1902).",
+      "tone": "success"
+    },
+    {
+      "id": "C2",
+      "program": "Field framework",
+      "order": 2,
+      "crossLinks": [],
+      "claim": "Conjugate modes: opposite charge, same positive energy",
+      "where": "l.207–213, l.1770–1777",
+      "verdict": "Holds within the model (l.2015).",
+      "tone": "success"
+    },
+    {
+      "id": "C3",
+      "program": "Field framework",
+      "order": 3,
+      "crossLinks": [],
+      "claim": "Gauge-invariant Lagrangian constructed",
+      "where": "l.1832",
+      "verdict": "Holds for the O(3) model (l.2172). The earlier toy coupling wasn't invariant.",
+      "tone": "success"
+    },
+    {
+      "id": "C4",
+      "program": "Field framework",
+      "order": 4,
+      "crossLinks": [],
+      "claim": "Mass formula m = ħω/c² 'Derived'",
+      "where": "l.681, l.1403",
+      "verdict": "Holds only as a toy relation. The inputs L, R, T, μ are free, and for nonlinear lumps dE/dQ = ω is the general relation (l.1803).",
+      "tone": "warning"
+    },
+    {
+      "id": "C5",
+      "program": "Field framework",
+      "order": 5,
+      "crossLinks": [],
+      "claim": "Charge magnitude Q = ħ 'Derived from quantization condition'",
+      "where": "l.683",
+      "verdict": "Doesn't hold as a derivation. It's a normalization convention (l.2141).",
+      "tone": "danger"
+    },
+    {
+      "id": "C6",
+      "program": "Field framework",
+      "order": 6,
+      "crossLinks": [],
+      "claim": "Coupling g_eff² ~ 1/ρ_s 'Toy-derived'",
+      "where": "l.633–654, l.685",
+      "verdict": "Withdrawn. The single-mode stiffness isn't intensive (l.839).",
+      "tone": "danger"
+    },
+    {
+      "id": "C7",
+      "program": "Field framework",
+      "order": 7,
+      "crossLinks": [],
+      "claim": "‘Structural formula for the fine-structure constant’",
+      "where": "l.1081, l.1409",
+      "verdict": "Only conditional. With the mode mass it fails by s/(s + 1); otherwise α = g₄²/4π with g₄ an input (l.2021).",
+      "tone": "danger"
+    },
+    {
+      "id": "C8",
+      "program": "Field framework",
+      "order": 8,
+      "crossLinks": [],
+      "claim": "λ_L = d 'Derived consistency condition'",
+      "where": "l.894, l.1028",
+      "verdict": "Automatic once m_A = 1/d is assumed. The progress report itself calls it 'not an independent derivation' (l.1391).",
+      "tone": "warning"
+    },
+    {
+      "id": "C9",
+      "program": "Field framework",
+      "order": 9,
+      "crossLinks": [],
+      "claim": "Q-balls as precedent for idling-engine rest energy",
+      "where": "l.1781–1809",
+      "verdict": "Not applicable to this potential (l.2023).",
+      "tone": "danger"
+    },
+    {
+      "id": "C10",
+      "program": "Field framework",
+      "order": 10,
+      "crossLinks": [],
+      "claim": "Photon mass m_γ = 0 'traveling wave, no boundary condition'",
+      "where": "l.291, l.686",
+      "verdict": "True in the toy, but the later bulk-vs-wall question reopens which mode is the physical photon (l.2033).",
+      "tone": "warning"
+    }
+  ],
+  "steps": [
+    {
+      "id": "O1",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [
+        "B2",
+        "I1"
+      ],
+      "title": "Decide what the physical photon is (B2)",
+      "detail": "Choose bulk 4D mode or wall-localized mode, and write the bulk-plus-wall gauge action that implements the choice (I1). This decides whether α is derivable at all."
+    },
+    {
+      "id": "O2",
+      "program": "Field framework",
+      "order": 2,
+      "crossLinks": [
+        "B1",
+        "B3"
+      ],
+      "title": "Settle which m_A enters α (B1, B3)",
+      "detail": "Use the full Pöschl–Teller spectrum. Test the s = 1/2 alternative (target M/κ = 2.86). Look for a condition that fixes g₄, or state that α is an input."
+    },
+    {
+      "id": "O3",
+      "program": "Field framework",
+      "order": 3,
+      "crossLinks": [
+        "B4",
+        "B5",
+        "I4"
+      ],
+      "title": "Build a stable finite 3D lump (B4, B5, I4)",
+      "detail": "Switch to a Q-ball-compatible potential, e.g. Friedberg–Lee–Sirlin, solve for a finite lump, and map tension to rest energy."
+    },
+    {
+      "id": "O4",
+      "program": "Field framework",
+      "order": 4,
+      "crossLinks": [
+        "I2",
+        "I3"
+      ],
+      "title": "Quantize charge properly (I2, I3)",
+      "detail": "Use the gauge-invariant Lagrangian, canonically quantize, and show a discrete charge spectrum."
+    },
+    {
+      "id": "O5",
+      "program": "Field framework",
+      "order": 5,
+      "crossLinks": [
+        "B6"
+      ],
+      "title": "Add a spinor sector (B6)",
+      "detail": "Localize a Dirac fermion on the defect, e.g. via Jackiw–Rossi zero modes, to make contact with the electron."
+    },
+    {
+      "id": "O6",
+      "program": "Field framework",
+      "order": 6,
+      "crossLinks": [
+        "I8",
+        "I9"
+      ],
+      "title": "Consistency checks (I8, I9)",
+      "detail": "Check Lorentz invariance of the membrane picture and reconcile the Dirac-sea reinterpretation with CPT and crossing."
+    },
+    {
+      "id": "O7",
+      "program": "Field framework",
+      "order": 7,
+      "crossLinks": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "I7"
+      ],
+      "title": "Extensions and validation (I7, M1–M6)",
+      "detail": "Non-Abelian hierarchy, CP violation, gravity coupling, a physical thickness definition, one status vocabulary, and at least one falsifiable prediction."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q1",
+      "program": "Field framework",
+      "order": 1,
+      "crossLinks": [
+        "B1",
+        "B2",
+        "B4",
+        "B5",
+        "B6"
+      ],
+      "text": "The highest-priority gaps are (i) resolving which gauge mass enters α and whether the physical photon is bulk or wall-localized, (ii) constructing a stable finite 3D lump with a Q-ball-compatible potential, and (iii) adding a spinor sector to make contact with the electron.",
+      "speaker": "review",
+      "location": "Final DeepSeek review, l.2184 (summary)",
+      "tags": [
+        "priority",
+        "photon",
+        "lump",
+        "spinor"
+      ],
+      "note": "",
+      "provenance": "Final DeepSeek review"
+    }
+  ],
+  "collections": {
+    "gaps": {
+      "caption": "{shown} of {total} gaps shown. Line numbers (l.) refer to the attached DeepSeek transcript. \"Source\" says whether the gap comes from the chat, from my reading, or both.",
+      "searchPlaceholder": "Search gaps, e.g. spinor, photon, α",
+      "searchFields": [
+        "id",
+        "name",
+        "missing",
+        "where",
+        "next",
+        "links",
+        "crossLinks"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "severity",
+          "label": "Severity",
+          "options": [
+            "All",
+            "Blocking",
+            "Important",
+            "Minor"
+          ],
+          "counts": true
+        },
+        {
+          "type": "select",
+          "field": "category",
+          "label": "Category",
+          "options": [
+            "All",
+            "Math",
+            "Physical consistency",
+            "Empirical",
+            "Conceptual/wording"
+          ]
+        },
+        {
+          "type": "select",
+          "field": "source",
+          "label": "Source",
+          "options": [
+            "All",
+            "Transcript",
+            "Both",
+            "My judgment"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by gap name (default: by severity)",
+        "default": [
+          {
+            "field": "severity",
+            "kind": "severity"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "name",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "name",
+          "label": "Gap",
+          "class": "col-wide"
+        },
+        {
+          "field": "missing",
+          "label": "What's missing",
+          "class": "col-wide"
+        },
+        {
+          "field": "where",
+          "label": "Where in chat",
+          "class": "col-wide"
+        },
+        {
+          "field": "severity",
+          "label": "Severity",
+          "toneMap": "severity",
+          "badge": true,
+          "class": "col-badge"
+        },
+        {
+          "field": "category",
+          "label": "Category",
+          "class": "col-badge"
+        },
+        {
+          "field": "next",
+          "label": "Next step",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Breaks link",
+          "class": "col-id"
+        },
+        {
+          "field": "source",
+          "label": "Source",
+          "class": "col-badge"
+        }
+      ]
+    },
+    "links": {
+      "caption": "{shown} of {total} links shown.",
+      "searchPlaceholder": "Search the chain, e.g. photon, charge, wall",
+      "searchFields": [
+        "id",
+        "premise",
+        "step",
+        "conclusion",
+        "why",
+        "rating",
+        "gaps"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "rating",
+          "label": "Rating",
+          "counts": true,
+          "options": [
+            "All",
+            "Solid",
+            "Plausible",
+            "Weak",
+            "Missing"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by premise (default: chain order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "premise",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "Link",
+          "class": "col-id"
+        },
+        {
+          "field": "premise",
+          "label": "Premise",
+          "class": "col-wide"
+        },
+        {
+          "field": "step",
+          "label": "Inference step",
+          "class": "col-wide"
+        },
+        {
+          "field": "conclusion",
+          "label": "Conclusion",
+          "class": "col-wide"
+        },
+        {
+          "field": "rating",
+          "label": "Rating",
+          "toneMap": "rating",
+          "badge": true,
+          "class": "col-badge"
+        },
+        {
+          "field": "why",
+          "label": "Why this rating",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Gaps",
+          "class": "col-id"
+        }
+      ]
+    },
+    "strengths": {
+      "caption": "{shown} of {total} strengths shown.",
+      "searchPlaceholder": "Search strengths",
+      "searchFields": [
+        "id",
+        "title",
+        "detail",
+        "where"
+      ],
+      "filters": [],
+      "sort": {
+        "toggleLabel": "Sort A–Z by title (default: listed order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "title",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "title",
+          "label": "Strength",
+          "class": "col-wide"
+        },
+        {
+          "field": "detail",
+          "label": "What holds",
+          "class": "col-wide"
+        },
+        {
+          "field": "where",
+          "label": "Where",
+          "class": "col-wide"
+        }
+      ]
+    },
+    "claims": {
+      "caption": "{shown} of {total} claims shown.",
+      "searchPlaceholder": "Search claims",
+      "searchFields": [
+        "id",
+        "claim",
+        "where",
+        "verdict"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "tone",
+          "label": "Tone",
+          "counts": true,
+          "options": [
+            "All",
+            {
+              "value": "success",
+              "label": "Success"
+            },
+            {
+              "value": "warning",
+              "label": "Warning"
+            },
+            {
+              "value": "danger",
+              "label": "Danger"
+            }
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by claim (default: listed order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "claim",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "claim",
+          "label": "Claim in chat",
+          "class": "col-wide"
+        },
+        {
+          "field": "where",
+          "label": "Where",
+          "class": "col-where"
+        },
+        {
+          "field": "verdict",
+          "label": "Verdict",
+          "toneFrom": "tone",
+          "class": "col-wide"
+        }
+      ]
+    },
+    "steps": {
+      "caption": "{shown} of {total} steps shown.",
+      "searchPlaceholder": "Search the closing order",
+      "searchFields": [
+        "id",
+        "title",
+        "detail"
+      ],
+      "filters": [],
+      "sort": {
+        "toggleLabel": "Sort A–Z by step (default: closing order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "title",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "title",
+          "label": "Step",
+          "class": "col-wide"
+        },
+        {
+          "field": "detail",
+          "label": "Detail",
+          "class": "col-wide"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Cross-links",
+          "class": "col-id"
+        }
+      ]
+    },
+    "quotes": {
+      "caption": "{shown} of {total} quotes shown.",
+      "searchPlaceholder": "Search quotes",
+      "searchFields": [
+        "id",
+        "text",
+        "speaker",
+        "location",
+        "tags",
+        "note",
+        "provenance"
+      ],
+      "filters": [
+        {
+          "type": "segmented",
+          "field": "speaker",
+          "label": "Source",
+          "counts": true,
+          "options": [
+            "All",
+            "review"
+          ]
+        },
+        {
+          "type": "select",
+          "field": "tags",
+          "label": "Tag",
+          "options": [
+            "All",
+            "priority",
+            "photon",
+            "lump",
+            "spinor"
+          ]
+        }
+      ],
+      "sort": {
+        "toggleLabel": "Sort A–Z by quote (default: listed order)",
+        "default": [
+          {
+            "field": "order",
+            "kind": "number"
+          }
+        ],
+        "alternate": [
+          {
+            "field": "text",
+            "kind": "alpha"
+          }
+        ]
+      },
+      "columns": [
+        {
+          "field": "id",
+          "label": "ID",
+          "class": "col-id"
+        },
+        {
+          "field": "text",
+          "label": "Quote",
+          "class": "col-wide"
+        },
+        {
+          "field": "speaker",
+          "label": "Source",
+          "class": "col-badge"
+        },
+        {
+          "field": "location",
+          "label": "Location",
+          "class": "col-wide"
+        },
+        {
+          "field": "tags",
+          "label": "Tags",
+          "class": "col-where"
+        },
+        {
+          "field": "crossLinks",
+          "label": "Cross-links",
+          "class": "col-id"
+        },
+        {
+          "field": "provenance",
+          "label": "Provenance",
+          "class": "col-wide"
+        }
+      ]
+    }
+  }
+}
